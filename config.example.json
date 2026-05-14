@@ -1,0 +1,31 @@
+{
+  "exchange": "bitget",
+  "symbol": "NVDAUSDT",
+  "product_type": "USDT-FUTURES",
+  "timeframe": "15m",
+  "higher_timeframe": "1H",
+  "bars": 300,
+  "higher_bars": 300,
+  "risk": {
+    "account_equity_usdt": 1000,
+    "risk_per_trade_pct": 0.5,
+    "max_leverage": 3,
+    "max_notional_usdt": 1000
+  },
+  "strategy": {
+    "fast_ema": 20,
+    "slow_ema": 50,
+    "regime_ema": 200,
+    "rsi_period": 14,
+    "atr_period": 14,
+    "donchian_period": 20,
+    "volume_window": 20,
+    "stop_atr": 2.2,
+    "tp1_r": 1.2,
+    "tp2_r": 2.4,
+    "min_score": 6.5,
+    "min_atr_pct": 0.001,
+    "max_atr_pct": 0.08,
+    "funding_extreme": 0.0015
+  }
+}
